@@ -1,0 +1,13 @@
+# Ignore dependencies
+node_modules/
+
+# Ignore logs and temp files
+*.log
+nohup.out
+
+# Ignore Forever logs
+.forever/
+
+# Ignore system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+<!-- Home Page -->
+<!doctype html>
+<html>
+  <head>
+    <title>Welcome to <%= shopName %></title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <h1><%= shopName %> Shop</h1>
+
+    <!-- Dynamic product list -->
+    <h2>Here are some things that we sell:</h2>
+    <ul>
+      <% for (let i = 0; i < productCategories.length; i++) { %>
+        <li><%= productCategories[i] %></li>
+      <% } %>
+    </ul>
+
+    <!-- Page links -->
+    <p>
+      <a href="/">Home</a> |
+      <a href="/about">About</a> |
+      <a href="/search">Search</a>|
+      <a href="/register">Register</a>|
+      <a href="/survey">Survey</a>
+    </p>
+    
+  </body>
+</html>

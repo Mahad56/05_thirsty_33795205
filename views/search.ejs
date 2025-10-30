@@ -1,0 +1,27 @@
+<!-- Search Page -->
+<!doctype html>
+<html>
+  <head>
+    <title>Search - <%= shopName %></title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <h1>Search <%= shopName %> Shop</h1>
+
+    <!-- FORM -->
+    <form action="/search_result" method="GET">
+      Keyword: <input id="search_box" type="text" name="search_text" />
+      Category: <input id="category_box" type="text" name="category" />
+      <input type="submit" value="OK" />
+    </form>
+
+    <!-- Page links -->
+    <p>
+      <a href="/">Home</a> |
+      <a href="/about">About</a> |
+      <a href="/search">Search</a>|
+      <a href="/register">Register</a>|
+      <a href="/survey">Survey</a>
+    </p>
+  </body>
+</html>

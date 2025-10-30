@@ -1,0 +1,45 @@
+<!-- Customer Survey Page -->
+<!doctype html>
+<html>
+  <head>
+    <title><%= shopName %> - Customer Survey</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <h1><%= shopName %> Customer Survey</h1>
+
+    <form method="POST" action="/survey_submitted">
+      <label>First Name:</label><br />
+      <input type="text" name="first" required /><br />
+
+      <label>Surname:</label><br />
+      <input type="text" name="last" required /><br />
+
+      <label>Email:</label><br />
+      <input type="email" name="email" required /><br />
+
+      <label>How old are you?</label><br />
+      <input type="number" name="age" min="1" required /><br />
+
+      <label>Which of the following drinks categories do you consume?</label><br />
+      <% for (let i = 0; i < productCategories.length; i++) { %>
+        <input type="radio" name="drinkCategory" value="<%= productCategories[i] %>" required />
+        <%= productCategories[i] %><br />
+      <% } %>
+
+      <label>Are you a student?</label>
+      <input type="checkbox" name="student" value="Yes" /><br /><br />
+
+      <input type="submit" value="Submit Survey" />
+    </form>
+
+    <!-- Page links -->
+    <p>
+      <a href="/">Home</a> |
+      <a href="/about">About</a> |
+      <a href="/search">Search</a> |
+      <a href="/register">Register</a> |
+      <a href="/survey">Survey</a>
+    </p>
+  </body>
+</html>
